@@ -106,13 +106,9 @@ GROQ_API_KEY = "YOUR_GROQ_API_KEY"
 Initialize the model:
 
 ```python
-from langchain_groq import ChatGroq
+from langchain.chat_models import init_chat_models
 
-llm = ChatGroq(
-    model="llama-3.3-70b-versatile",
-    temperature=0,
-    api_key=GROQ_API_KEY
-)
+model=init_chat_model('llama-3.3-70b-versatile',api_key=groq_key,model_provider='groq')
 ```
 
 ## 🔧 Available Tools
